@@ -1,0 +1,6 @@
+{
+  "name": "CAP AI Submission Portal",
+  "description": "CAP AI's secure, enterprise-grade portal for uploading, reviewing, and managing submission forms and attachments with advanced dashboards.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

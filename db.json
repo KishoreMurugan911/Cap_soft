@@ -1,0 +1,285 @@
+{
+  "users": [
+    {
+      "id": "usr_admin",
+      "first_name": "Marcus",
+      "last_name": "Chen",
+      "organization": "Acme Enterprise",
+      "email": "admin@copcorporate.com",
+      "phone": "+1 (555) 019-2834",
+      "password_hash": "hash_-969161597_ad",
+      "role": "admin",
+      "status": "active",
+      "created_at": "2026-01-10T08:00:00Z",
+      "updated_at": "2026-01-10T08:00:00Z"
+    },
+    {
+      "id": "usr_reviewer_1",
+      "first_name": "Sarah",
+      "last_name": "Jenkins",
+      "organization": "Compliance Dept",
+      "email": "sarah@copcorporate.com",
+      "phone": "+1 (555) 012-3456",
+      "password_hash": "hash_1365358093_re",
+      "role": "reviewer",
+      "status": "active",
+      "created_at": "2026-01-12T09:30:00Z",
+      "updated_at": "2026-01-12T09:30:00Z"
+    },
+    {
+      "id": "usr_user_1",
+      "first_name": "David",
+      "last_name": "Miller",
+      "organization": "DevOps & Cloud Solutions",
+      "email": "david@copcorporate.com",
+      "phone": "+1 (555) 015-6789",
+      "password_hash": "hash_-147178873_us",
+      "role": "user",
+      "status": "active",
+      "created_at": "2026-01-15T10:00:00Z",
+      "updated_at": "2026-01-15T10:00:00Z"
+    },
+    {
+      "id": "usr_user_2",
+      "first_name": "Elena",
+      "last_name": "Rodriguez",
+      "organization": "Marketing Agency Inc.",
+      "email": "elena@copcorporate.com",
+      "phone": "+1 (555) 017-4321",
+      "password_hash": "hash_-147178873_us",
+      "role": "user",
+      "status": "active",
+      "created_at": "2026-02-01T11:00:00Z",
+      "updated_at": "2026-02-01T11:00:00Z"
+    },
+    {
+      "id": "usr_1782802724018_q21g",
+      "first_name": "user",
+      "last_name": "m",
+      "organization": "cap",
+      "email": "user@gmail.com",
+      "phone": "654546546546",
+      "password_hash": "hash_1450575459_12",
+      "role": "user",
+      "status": "active",
+      "created_at": "2026-06-30T06:58:44.018Z",
+      "updated_at": "2026-06-30T06:58:44.018Z"
+    }
+  ],
+  "submissions": [
+    {
+      "id": "sub_1",
+      "submission_number": "SUB-92041",
+      "user_id": "usr_user_1",
+      "title": "Cloud Migration Plan v2",
+      "category": "Infrastructure",
+      "description": "Comprehensive design strategy to shift legacy database clusters to modern containerized microservices with minimal downtime.",
+      "department": "IT Infrastructure",
+      "priority": "high",
+      "status": "Under Review",
+      "remarks": "Awaiting feedback from Sarah on security group compliance.",
+      "submitted_at": "2026-06-24T14:30:00Z",
+      "updated_at": "2026-06-25T09:15:00Z",
+      "assigned_reviewer_id": "usr_reviewer_1"
+    },
+    {
+      "id": "sub_2",
+      "submission_number": "SUB-92038",
+      "user_id": "usr_user_1",
+      "title": "Quarterly Security Audit",
+      "category": "Compliance",
+      "description": "Full automated and manual code audit results for our payment gateway integration including dependency vulnerability scans.",
+      "department": "Security & Quality",
+      "priority": "critical",
+      "status": "Approved",
+      "remarks": "All high and medium issues resolved.",
+      "submitted_at": "2026-06-23T11:00:00Z",
+      "updated_at": "2026-06-23T16:45:00Z",
+      "assigned_reviewer_id": "usr_reviewer_1"
+    },
+    {
+      "id": "sub_3",
+      "submission_number": "SUB-92035",
+      "user_id": "usr_user_2",
+      "title": "Frontend Rebrand Assets",
+      "category": "Marketing",
+      "description": "Vector SVG logos, redesigned typography sheets, and dark/light color palette specifications for the company rebrand.",
+      "department": "Creative & Design",
+      "priority": "medium",
+      "status": "Submitted",
+      "remarks": "Uploaded complete design zip file containing Figma export.",
+      "submitted_at": "2026-06-22T09:00:00Z",
+      "updated_at": "2026-06-22T09:00:00Z"
+    },
+    {
+      "id": "sub_4",
+      "submission_number": "SUB-92029",
+      "user_id": "usr_user_2",
+      "title": "Partner API Documentation",
+      "category": "Technical",
+      "description": "Detailed OpenAPI / Swagger specification drafts detailing core B2B endpoint contracts, rate limits, and error schemas.",
+      "department": "Product Integration",
+      "priority": "low",
+      "status": "Rejected",
+      "remarks": "Incomplete scope. Missing webhooks parameters documentation. Please re-submit.",
+      "submitted_at": "2026-06-21T16:20:00Z",
+      "updated_at": "2026-06-22T10:30:00Z",
+      "assigned_reviewer_id": "usr_reviewer_1"
+    },
+    {
+      "id": "sub_5",
+      "submission_number": "SUB-92011",
+      "user_id": "usr_user_1",
+      "title": "User Authentication RFC",
+      "category": "Security",
+      "description": "Request for comments on implementing federated SSO protocols across internal dashboards using secure OAuth flows.",
+      "department": "Security & Quality",
+      "priority": "critical",
+      "status": "Approved",
+      "remarks": "Approved by security team.",
+      "submitted_at": "2026-06-18T10:15:00Z",
+      "updated_at": "2026-06-19T14:00:00Z",
+      "assigned_reviewer_id": "usr_reviewer_1"
+    },
+    {
+      "id": "sub_6",
+      "submission_number": "SUB-91998",
+      "user_id": "usr_user_1",
+      "title": "Budget Proposal FY24",
+      "category": "Finance",
+      "description": "Proposed operational expenditures for developer tooling licenses, cloud server compute power, and test infrastructure.",
+      "department": "Finance Planning",
+      "priority": "medium",
+      "status": "Returned for Correction",
+      "remarks": "Missing actual quotes from major cloud providers. Please attach.",
+      "submitted_at": "2026-06-15T08:30:00Z",
+      "updated_at": "2026-06-16T12:00:00Z",
+      "assigned_reviewer_id": "usr_reviewer_1"
+    },
+    {
+      "id": "sub_7",
+      "submission_number": "SUB-91985",
+      "user_id": "usr_user_1",
+      "title": "Legacy DB Archive Plan",
+      "category": "Infrastructure",
+      "description": "Draft plan to archive database entries older than 5 years into cold S3 storage to speed up database queries.",
+      "department": "IT Infrastructure",
+      "priority": "low",
+      "status": "Draft",
+      "remarks": "Still editing the details of compression parameters.",
+      "submitted_at": null,
+      "updated_at": "2026-06-28T10:00:00Z"
+    }
+  ],
+  "submissionFiles": [
+    {
+      "id": "fil_1",
+      "submission_id": "sub_1",
+      "file_name": "cloud-migration-spec-v2.pdf",
+      "file_path": "/uploads/cloud-migration-spec-v2.pdf",
+      "file_size": 1420500,
+      "file_type": "application/pdf"
+    },
+    {
+      "id": "fil_2",
+      "submission_id": "sub_2",
+      "file_name": "payment-audit-report.docx",
+      "file_path": "/uploads/payment-audit-report.docx",
+      "file_size": 524000,
+      "file_type": "application/vnd.openxmlformats-officedocument.wordprocessingml.document"
+    },
+    {
+      "id": "fil_3",
+      "submission_id": "sub_3",
+      "file_name": "rebrand-assets.zip",
+      "file_path": "/uploads/rebrand-assets.zip",
+      "file_size": 12582900,
+      "file_type": "application/zip"
+    }
+  ],
+  "comments": [
+    {
+      "id": "com_1",
+      "submission_id": "sub_1",
+      "reviewer_id": "usr_reviewer_1",
+      "reviewer_name": "Sarah Jenkins",
+      "comment": "The containerized architecture looks excellent, but please elaborate on the replication strategy for the database.",
+      "created_at": "2026-06-25T09:15:00Z"
+    },
+    {
+      "id": "com_2",
+      "submission_id": "sub_4",
+      "reviewer_id": "usr_reviewer_1",
+      "reviewer_name": "Sarah Jenkins",
+      "comment": "Rejected because we need a full breakdown of OAuth parameters. Standard credentials fields are not enough.",
+      "created_at": "2026-06-22T10:30:00Z"
+    },
+    {
+      "id": "com_3",
+      "submission_id": "sub_6",
+      "reviewer_id": "usr_reviewer_1",
+      "reviewer_name": "Sarah Jenkins",
+      "comment": "Please upload actual quotes in XLSX format from cloud providers so we can reconcile with the general ledger.",
+      "created_at": "2026-06-16T12:00:00Z"
+    }
+  ],
+  "auditLogs": [
+    {
+      "id": "log_1782802887422_so34",
+      "user_id": "usr_1782802724018_q21g",
+      "user_email": "user@gmail.com",
+      "action": "User logged in successfully",
+      "timestamp": "2026-06-30T07:01:27.422Z"
+    },
+    {
+      "id": "log_1782802754811_g4uc",
+      "user_id": "usr_1782802724018_q21g",
+      "user_email": "user@gmail.com",
+      "action": "User logged out",
+      "timestamp": "2026-06-30T06:59:14.811Z"
+    },
+    {
+      "id": "log_1782802735434_u9cp",
+      "user_id": "usr_1782802724018_q21g",
+      "user_email": "user@gmail.com",
+      "action": "User logged in successfully",
+      "timestamp": "2026-06-30T06:58:55.434Z"
+    },
+    {
+      "id": "log_1782802724018_yw6f",
+      "user_id": "usr_1782802724018_q21g",
+      "user_email": "user@gmail.com",
+      "action": "User registered successfully",
+      "timestamp": "2026-06-30T06:58:44.018Z"
+    },
+    {
+      "id": "log_1",
+      "user_id": "usr_admin",
+      "user_email": "admin@copcorporate.com",
+      "action": "System initialized with demo dataset",
+      "timestamp": "2026-06-29T08:00:00Z"
+    },
+    {
+      "id": "log_2",
+      "user_id": "usr_user_1",
+      "user_email": "david@copcorporate.com",
+      "action": "LoggedIn to system",
+      "timestamp": "2026-06-29T10:15:00Z"
+    },
+    {
+      "id": "log_3",
+      "user_id": "usr_user_1",
+      "user_email": "david@copcorporate.com",
+      "action": "Created submission SUB-92041",
+      "timestamp": "2026-06-24T14:30:00Z"
+    }
+  ],
+  "sessions": [
+    {
+      "id": "ses_1782802887421",
+      "user_id": "usr_1782802724018_q21g",
+      "token": "token_w976epqhwidmr0at3wd",
+      "login_time": "2026-06-30T07:01:27.421Z"
+    }
+  ]
+}
